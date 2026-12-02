@@ -7,3 +7,5 @@ seaborn
 mlflow
 pytest
 ipykernel
+pyyaml
+nibabel

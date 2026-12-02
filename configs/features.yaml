@@ -1,0 +1,6 @@
+data_dir: data
+out_dir: outputs/features
+n_subjects: 40
+atlas: msdl
+kind: correlation
+id_column: Subject
