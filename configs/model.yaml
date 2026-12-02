@@ -6,7 +6,8 @@ run_name: msdl_corr_logreg
 id_column: Subject
 label_column: adhd
 site_column: site
-motion_column: MeanFD
+baselines:
+  motion_only: [MeanFD]
 
 model:
   C: 1.0

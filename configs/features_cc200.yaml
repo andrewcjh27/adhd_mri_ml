@@ -1,0 +1,9 @@
+source: athena
+root: data/adhd200_athena
+phenotypes: data/adhd200_athena/adhd200_preprocessed_phenotypics.tsv
+motion_dir: data/adhd200_athena/motion
+out_dir: outputs/features
+atlas: cc200
+filtered: true
+min_timepoints: 50
+kind: correlation

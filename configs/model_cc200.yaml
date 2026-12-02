@@ -1,0 +1,21 @@
+features: outputs/features/cc200_correlation_b4bf47b0   # fill in after step 5h
+tracking_uri: sqlite:///mlflow.db
+experiment: adhd200_full
+run_name: cc200_corr_logreg
+
+id_column: subject_id
+label_column: adhd
+site_column: site
+
+baselines:
+  motion_only: [max_motion_mm, max_rotation_deg]
+  sex_only: [is_male]
+  age_sex: [age, is_male]
+
+model:
+  C: 1.0
+  use_fisher_z: true
+
+n_permutations: 100
+n_jobs: -1
+seed: 134
