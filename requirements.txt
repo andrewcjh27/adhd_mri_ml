@@ -1,0 +1,9 @@
+nilearn
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+mlflow
+pytest
+ipykernel
