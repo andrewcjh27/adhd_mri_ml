@@ -18,7 +18,7 @@ def test_loso_learns_a_separable_signal():
     X[:, 0] += y * 0.5                              # feature 0 carries the label
     groups = np.repeat(["A", "B", "C"], 20)
     overall, per_site, oof = evaluate_loso(make_pipeline(use_fisher_z=False), X, y, groups)
-    assert overall["accuracy"] > 0.9
+    assert overall["mean_site_auc"] > 0.9
     assert len(per_site) == 3 and len(oof) == 60
 
 def test_shuffle_within_keeps_site_proportions():
