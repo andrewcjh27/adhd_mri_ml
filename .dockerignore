@@ -1,0 +1,9 @@
+.venv/
+data/
+outputs/
+mlruns/
+notebooks/
+.git/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
