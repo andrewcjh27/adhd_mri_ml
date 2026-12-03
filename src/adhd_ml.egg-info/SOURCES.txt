@@ -1,9 +1,0 @@
-pyproject.toml
-src/adhd_ml/__init__.py
-src/adhd_ml/build_features.py
-src/adhd_ml/connectivity.py
-src/adhd_ml.egg-info/PKG-INFO
-src/adhd_ml.egg-info/SOURCES.txt
-src/adhd_ml.egg-info/dependency_links.txt
-src/adhd_ml.egg-info/top_level.txt
-tests/test_connectivity.py
