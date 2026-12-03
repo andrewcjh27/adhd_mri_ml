@@ -1,0 +1,89 @@
+{
+  "features": "cc200_correlation_b4bf47b0",
+  "atlas": "cc200",
+  "connectivity_kind": "correlation",
+  "n_subjects": 864,
+  "n_adhd": 324,
+  "n_controls": 540,
+  "n_features": 16653,
+  "n_sites": 7,
+  "min_cases_per_class_for_site_mean": 10,
+  "C_grid": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0
+  ],
+  "sites_in_mean": [
+    "KKI",
+    "NYU",
+    "NeuroIMAGE",
+    "OHSU",
+    "Peking"
+  ],
+  "chosen_C_per_test_site": {
+    "KKI": 0.01,
+    "NYU": 0.01,
+    "NeuroIMAGE": 0.001,
+    "OHSU": 0.01,
+    "Peking": 0.0001,
+    "Pittsburgh": 0.0001,
+    "WashU": 0.0001
+  },
+  "models": {
+    "connectivity": {
+      "mean_site_auc": 0.4910340729435525,
+      "mean_site_balanced_accuracy": 0.5076142003879122,
+      "pooled_auc_biased": 0.4147119341563786
+    },
+    "chance": {
+      "mean_site_auc": 0.5,
+      "mean_site_balanced_accuracy": 0.5,
+      "pooled_auc_biased": 0.3054355281207133
+    },
+    "motion_only": {
+      "mean_site_auc": 0.5576906648002673,
+      "mean_site_balanced_accuracy": 0.5167962029792575,
+      "pooled_auc_biased": 0.5024748513946045
+    },
+    "sex_only": {
+      "mean_site_auc": 0.6390913304503997,
+      "mean_site_balanced_accuracy": 0.6390913304503997,
+      "pooled_auc_biased": 0.6006973022405121
+    },
+    "age_sex": {
+      "mean_site_auc": 0.6665096859953412,
+      "mean_site_balanced_accuracy": 0.603319324678394,
+      "pooled_auc_biased": 0.6265746456332876
+    },
+    "conn_age_sex": {
+      "mean_site_auc": 0.4958019757406908,
+      "mean_site_balanced_accuracy": 0.5127909680646798,
+      "pooled_auc_biased": 0.41665523548239597
+    }
+  },
+  "site_decoding": {
+    "site_accuracy": 0.9270833333333334,
+    "site_balanced_accuracy": 0.9111974904528095,
+    "n_sites": 7,
+    "chance_balanced_accuracy": 0.14285714285714285,
+    "majority_site_rate": 0.2777777777777778
+  },
+  "permutation": {
+    "n_permutations": 500,
+    "labels_shuffled": "within each site",
+    "C_fixed": 0.01,
+    "observed_mean_site_auc": 0.49061277433730704,
+    "null_mean": 0.5008407938741629,
+    "null_95th_percentile": 0.5521439205906165,
+    "p_value": 0.6487025948103793
+  },
+  "environment": {
+    "python": "3.12.13",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "nilearn": "0.14.1"
+  },
+  "created": "2026-12-03T02:01:27+00:00"
+}

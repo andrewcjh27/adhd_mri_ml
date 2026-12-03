@@ -1,0 +1,11 @@
+{
+  "phenotype_rows": 973,
+  "labels_withheld_brown": 26,
+  "labeled": 947,
+  "failed_or_missing_athena_qc": 75,
+  "labeled_and_qc_passed": 872,
+  "missing_sex": 1,
+  "eligible": 871,
+  "no_usable_session1_scan": 7,
+  "analysed": 864
+}
