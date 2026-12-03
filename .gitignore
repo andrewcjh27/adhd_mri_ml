@@ -2,8 +2,11 @@
 data/
 outputs/
 mlruns/
-__pycache__/
-.ipynb_checkpoints/
-.DS_Store
 mlflow.db
 mlartifacts/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+*.egg-info/
+requirements-lock.txtpip

@@ -1,21 +1,34 @@
-features: outputs/features/cc200_correlation_b4bf47b0   # fill in after step 5h
+# Full ADHD-200 (Athena CC200) evaluation. Run after: python -m adhd_ml.build_features configs/features_cc200.yaml
+features: outputs/features/cc200_correlation_b4bf47b0   # tag printed by build_features (hash of features_cc200.yaml)
+results_dir: results/cc200_full
 tracking_uri: sqlite:///mlflow.db
-experiment: adhd200_full
-run_name: cc200_corr_logreg
+experiment: adhd200_final
+run_name: cc200_final
 
 id_column: subject_id
 label_column: adhd
 site_column: site
+min_cases: 10            # a test site enters the mean AUC only with >= 10 ADHD and >= 10 controls
 
+# Confound baselines, evaluated on the same leave-one-site-out splits as the connectivity model
 baselines:
   motion_only: [max_motion_mm, max_rotation_deg]
   sex_only: [is_male]
   age_sex: [age, is_male]
 
+# Does connectivity add anything on top of age and sex?
+combined:
+  conn_age_sex: [age, is_male]
+
 model:
-  C: [0.0001, 0.001, 0.01, 0.1, 1.0]
+  C: [0.0001, 0.001, 0.01, 0.1, 1.0]   # chosen by 5-fold inner CV inside each training fold
   use_fisher_z: true
 
-n_permutations: 0
-n_jobs: -1
+site_decoding_C: 1.0
+
+n_permutations: 500
+permutation_C: auto      # C chosen most often by the inner CV; re-tuning inside every permutation is too slow
+n_jobs: 2
 seed: 134
+
+sex_min_cases: 5         # used only by the draft sex_analysis.py (not reported yet)

@@ -1,4 +1,6 @@
+# 40-subject Nilearn ADHD sample (pipeline prototype). Run after: python -m adhd_ml.build_features configs/features.yaml
 features: outputs/features/msdl_correlation_03fbf0a0   # which feature version to use
+results_dir: results/msdl_sample
 tracking_uri: sqlite:///mlflow.db
 experiment: adhd_baseline
 run_name: msdl_corr_logreg
@@ -6,6 +8,8 @@ run_name: msdl_corr_logreg
 id_column: Subject
 label_column: adhd
 site_column: site
+min_cases: 3             # sites here have only 8 subjects each
+
 baselines:
   motion_only: [MeanFD]
 
