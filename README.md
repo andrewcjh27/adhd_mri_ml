@@ -10,7 +10,7 @@ The contribution is the evaluation: site-held-out testing, a site-unbiased metri
 
 ## How this project started
 
-ADHD is diagnosed far more often in boys than in girls, and I first asked whether biology could explain part of that gap. In a genomics project, I tested whether 76 GWAS-prioritized ADHD risk genes showed sex-biased expression across five GTEx brain regions, adjusting for age, RNA quality and ischemic time and comparing against 1,000 matched random gene sets. The risk genes showed no more sex difference than random genes did.
+ADHD is diagnosed far more often in boys than in girls, and I first asked whether biology could explain part of that gap. In a [genomics project](https://github.com/andrewcjh27/adhd_project), I tested whether 76 GWAS-prioritized ADHD risk genes showed sex-biased expression across five GTEx brain regions, adjusting for age, RNA quality and ischemic time and comparing against 1,000 matched random gene sets. The risk genes showed no more sex difference than random genes did.
 
 Gene expression is one step removed from how the brain works, so I turned to brain function directly: can resting-state connectivity tell children with ADHD apart from those without?
 
