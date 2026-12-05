@@ -8,6 +8,14 @@ The contribution is the evaluation: site-held-out testing, a site-unbiased metri
 
 ---
 
+## How this project started
+
+ADHD is diagnosed far more often in boys than in girls, and I first asked whether biology could explain part of that gap. In a genomics project, I tested whether 76 GWAS-prioritized ADHD risk genes showed sex-biased expression across five GTEx brain regions, adjusting for age, RNA quality and ischemic time and comparing against 1,000 matched random gene sets. The risk genes showed no more sex difference than random genes did.
+
+Gene expression is one step removed from how the brain works, so I turned to brain function directly: can resting-state connectivity tell children with ADHD apart from those without?
+
+I already knew one way this could go wrong. Working with multi-institutional CT scans at Asan Medical Center, I learned how much images differ depending on which hospital they came from. ADHD-200 pools 7 sites with very different shares of ADHD cases, so a model could learn the hospital and look like it was learning ADHD. ADHD is diagnosed through interviews and behavior ratings, so an objective brain-based marker would be valuable, especially for groups like girls who may be missed. But a marker that only works because of where a scan was taken would look trustworthy while being wrong. This project is built to tell those two apart.
+
 ## Problem
 
 Published ADHD-vs-control classifiers from resting-state fMRI often report high accuracy that does not replicate. Two confounds explain much of the gap:
